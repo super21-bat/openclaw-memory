@@ -1,0 +1,15 @@
+.DS_Store
+.clawhub/
+.obsidian/
+.openclaw/logs/
+.openclaw/credentials/
+openclaw.json
+*.png
+*.jpg
+*.mp4
+*.pdf
+_repos/
+comic/
+qq-downloads/
+node_modules/
+*.log
